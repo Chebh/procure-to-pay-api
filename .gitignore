@@ -32,6 +32,11 @@ build/
 ### VS Code ###
 .vscode/
 
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
 # Compiled class file
 *.class
 
